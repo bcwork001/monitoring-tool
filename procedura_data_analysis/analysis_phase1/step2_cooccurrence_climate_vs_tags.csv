@@ -1,0 +1,12 @@
+_climate_zone,Anomaly,Biotech,Conflict,Desert,Flooded,Fungal,Ice,Industrial,Mutagenic,Post-apocalyptic,Psychic,Ruins,Swamp,Urban,Wasteland,Water
+Temperate,0,3,3,3,5,2,3,8,0,3,0,11,0,5,9,0
+Humid Continental,3,3,0,3,3,0,0,6,0,0,0,12,0,9,12,9
+Tropical,3,0,0,0,3,0,0,0,0,0,0,3,0,0,3,3
+Cold Temperate,3,0,0,0,0,0,0,3,0,0,0,3,0,3,3,0
+Cold Semi-arid,3,0,0,3,0,0,0,3,0,0,0,3,0,0,3,0
+Cold Semi-Arid,3,0,0,0,0,0,0,3,0,0,3,3,0,0,3,0
+BWh,0,0,0,3,0,0,0,3,0,0,0,3,0,3,3,0
+Mediterranean,0,5,0,0,5,0,0,5,0,0,0,3,0,2,5,0
+Cold desert,3,0,0,3,0,0,0,0,0,0,0,3,0,3,3,0
+Cfa,10,10,0,0,0,0,0,0,10,0,0,10,0,0,10,0
+Humid Subtropical,10,0,0,0,10,0,0,0,0,0,0,10,10,0,10,0

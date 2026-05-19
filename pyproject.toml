@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "monitor-tool"
+version = "0.1.0"
+description = "Monitor tools using Procedura and Stack"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "python-dotenv>=1.2.1",
+    "zstandard>=0.25.0",
+    "fastapi>=0.128.0",
+    "uvicorn>=0.40.0",
+    "pydantic-settings>=2.12.0",
+    "websockets==13.1",
+    "matplotlib>=3.5.0",
+]
+
+[project.scripts]
+monitor-tool = "monitor_tool.main:main"
+monitor-tool-api = "monitor_tool.cli.handlers.workflows:start_api"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["monitor_tool*", "procedura_sdk*", "stack*"]
+exclude = ["api_output*", "cli_output*", "logs*", "tests*"]

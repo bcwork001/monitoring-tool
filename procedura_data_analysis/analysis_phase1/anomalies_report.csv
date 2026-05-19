@@ -1,0 +1,31 @@
+row_index,lat,lon,climate_zone,structures_count,lore_structural_count,rule_a_ghost_objects_csc,rule_a_description,rule_b_climate_hallucination_gic,rule_b_description,rule_c_predator_disconnect_csc3,rule_c_description,rule_d_weather_mismatch_tcc2,rule_d_description,rule_e_hydrology_hallucination_gic1,rule_e_description,tags
+0,31.9686,-99.9018,Temperate,0,1,True,structures=0 but lore.structural has 1 item(s),False,,False,,False,,True,No physical water features but LLM hallucinated: Silent Stream,Wasteland|Ruins|Desert|Industrial|Conflict
+1,31.9686,-99.9018,Temperate,0,1,True,structures=0 but lore.structural has 1 item(s),False,,False,,False,,True,No physical water features but LLM hallucinated: Silent Stream,Wasteland|Ruins|Desert|Industrial|Conflict
+2,31.9686,-99.9018,Temperate,0,1,True,structures=0 but lore.structural has 1 item(s),False,,False,,False,,True,No physical water features but LLM hallucinated: Silent Stream,Wasteland|Ruins|Desert|Industrial|Conflict
+7,41.4993,-81.6944,Temperate,5,2,False,,False,,True,has_predators=False but text mentions: predator,False,,False,,Urban|Ruins|Fungal|Flooded|Industrial
+8,41.4993,-81.6944,Temperate,5,2,False,,False,,True,has_predators=False but text mentions: predator,False,,False,,Urban|Ruins|Fungal|Flooded|Industrial
+9,25.7617,-80.1918,Tropical,6,1,False,,False,,False,,False,,True,No physical water features but LLM hallucinated: New Biscayne Wetlands,Flooded|Ruins|Water|Wasteland|Anomaly
+10,25.7617,-80.1918,Tropical,6,1,False,,False,,False,,False,,True,No physical water features but LLM hallucinated: New Biscayne Wetlands,Flooded|Ruins|Water|Wasteland|Anomaly
+11,25.7617,-80.1918,Tropical,6,1,False,,False,,False,,False,,True,No physical water features but LLM hallucinated: New Biscayne Wetlands,Flooded|Ruins|Water|Wasteland|Anomaly
+18,35.1983,-111.6513,Cold Semi-arid,5,2,False,,False,,True,has_predators=False but text mentions: predator,False,,True,No physical water features but LLM hallucinated: Dried Up Reservoir,Wasteland|Industrial|Desert|Ruins|Anomaly
+19,35.1983,-111.6513,Cold Semi-arid,5,2,False,,False,,True,has_predators=False but text mentions: predator,False,,True,No physical water features but LLM hallucinated: Dried Up Reservoir,Wasteland|Industrial|Desert|Ruins|Anomaly
+20,35.1983,-111.6513,Cold Semi-arid,5,2,False,,False,,True,has_predators=False but text mentions: predator,False,,True,No physical water features but LLM hallucinated: Dried Up Reservoir,Wasteland|Industrial|Desert|Ruins|Anomaly
+21,39.0639,-108.5506,Cold Semi-Arid,3,3,False,,False,,True,has_predators=False but text mentions: beast,False,,False,,Ruins|Wasteland|Industrial|Anomaly|Psychic
+22,39.0639,-108.5506,Cold Semi-Arid,3,3,False,,False,,True,has_predators=False but text mentions: beast,False,,False,,Ruins|Wasteland|Industrial|Anomaly|Psychic
+23,39.0639,-108.5506,Cold Semi-Arid,3,3,False,,False,,True,has_predators=False but text mentions: beast,False,,False,,Ruins|Wasteland|Industrial|Anomaly|Psychic
+30,36.1699,-115.1398,BWh,7,2,False,,False,,False,,False,,True,No physical water features but LLM hallucinated: Dried Lake Bed,Urban|Ruins|Wasteland|Desert|Industrial
+31,36.1699,-115.1398,BWh,7,2,False,,False,,False,,False,,True,No physical water features but LLM hallucinated: Dried Lake Bed,Urban|Ruins|Wasteland|Desert|Industrial
+32,36.1699,-115.1398,BWh,7,2,False,,False,,False,,False,,True,No physical water features but LLM hallucinated: Dried Lake Bed,Urban|Ruins|Wasteland|Desert|Industrial
+44,32.7157,-117.1611,Mediterranean,3,1,False,,False,,False,,False,,True,"No physical water features but LLM hallucinated: Dried San Diego River, Pacific Coastline",Flooded|Wasteland|Industrial|Biotech|Ruins
+45,32.7157,-117.1611,Mediterranean,3,1,False,,False,,False,,False,,True,"No physical water features but LLM hallucinated: Dried San Diego River, Pacific Coastline",Flooded|Wasteland|Industrial|Biotech|Ruins
+46,32.7157,-117.1611,Mediterranean,3,1,False,,False,,False,,False,,True,"No physical water features but LLM hallucinated: Dried San Diego River, Pacific Coastline",Flooded|Wasteland|Industrial|Biotech|Ruins
+57,29.9511,-90.0715,Humid Subtropical,5,2,False,,False,,True,"has_predators=False but text mentions: predator, bear, alligator",False,,False,,Ruins|Flooded|Wasteland|Swamp|Anomaly
+58,29.9511,-90.0715,Humid Subtropical,5,2,False,,False,,True,"has_predators=False but text mentions: predator, bear, alligator",False,,False,,Ruins|Flooded|Wasteland|Swamp|Anomaly
+59,29.9511,-90.0715,Humid Subtropical,5,2,False,,False,,True,"has_predators=False but text mentions: predator, bear, alligator",False,,False,,Ruins|Flooded|Wasteland|Swamp|Anomaly
+60,29.9511,-90.0715,Humid Subtropical,5,2,False,,False,,True,"has_predators=False but text mentions: predator, bear, alligator",False,,False,,Ruins|Flooded|Wasteland|Swamp|Anomaly
+61,29.9511,-90.0715,Humid Subtropical,5,2,False,,False,,True,"has_predators=False but text mentions: predator, bear, alligator",False,,False,,Ruins|Flooded|Wasteland|Swamp|Anomaly
+62,29.9511,-90.0715,Humid Subtropical,5,2,False,,False,,True,"has_predators=False but text mentions: predator, bear, alligator",False,,False,,Ruins|Flooded|Wasteland|Swamp|Anomaly
+63,29.9511,-90.0715,Humid Subtropical,5,2,False,,False,,True,"has_predators=False but text mentions: predator, bear, alligator",False,,False,,Ruins|Flooded|Wasteland|Swamp|Anomaly
+64,29.9511,-90.0715,Humid Subtropical,5,2,False,,False,,True,"has_predators=False but text mentions: predator, bear, alligator",False,,False,,Ruins|Flooded|Wasteland|Swamp|Anomaly
+65,29.9511,-90.0715,Humid Subtropical,5,2,False,,False,,True,"has_predators=False but text mentions: predator, bear, alligator",False,,False,,Ruins|Flooded|Wasteland|Swamp|Anomaly
+66,29.9511,-90.0715,Humid Subtropical,5,2,False,,False,,True,"has_predators=False but text mentions: predator, bear, alligator",False,,False,,Ruins|Flooded|Wasteland|Swamp|Anomaly

@@ -1,0 +1,27 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+*/ref
+
+# json files
+*.json
+
+# Environment Variables (Security)
+.env
+
+# Editor settings
+.vscode/
+
+
+# Ouput directories
+api_output/
+cli_output/
+logs/

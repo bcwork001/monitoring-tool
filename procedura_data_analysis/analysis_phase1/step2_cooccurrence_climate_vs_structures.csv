@@ -1,0 +1,12 @@
+_climate_zone,barn,boat dock,campus academic building,casino,church,commercial building,convention center,cultural center,dam facility,entertainment venue,farmstead barn,greenhouse,historical monument,hospital,hotel,hotel complex,industrial warehouse,lighthouse,marina facility,monument,museum,office building,parking garage,research facility,residential building,residential buildings,residential farmhouse,residential high-rise,residential high‑rise,residential house,residential skyscraper,restaurant,shopping center,shopping complex,shopping mall,stadium,university campus
+Temperate,0,3,0,0,0,0,0,0,3,0,0,0,0,0,0,0,5,3,0,3,2,2,0,0,0,0,0,2,3,3,0,0,0,0,0,5,0
+Humid Continental,3,0,0,0,0,3,0,0,0,0,3,3,0,0,0,0,3,0,0,0,6,3,0,0,0,0,3,3,3,3,0,0,0,0,0,6,0
+Tropical,0,0,0,0,0,0,0,3,0,0,0,0,0,0,3,0,0,0,0,0,0,3,3,0,0,0,0,3,0,0,0,0,0,3,0,0,0
+Cold Temperate,0,0,0,0,0,3,0,0,0,0,0,0,3,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0
+Cold Semi-arid,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,3,0,3,0,0,0,0,0,0,0,0,0,3,3
+Cold Semi-Arid,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,3,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0
+BWh,0,0,0,3,0,0,3,0,0,3,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,3,0,0,3,0,0
+Mediterranean,0,0,0,0,0,3,0,2,0,0,0,0,0,0,2,0,0,0,3,0,0,2,2,0,0,0,0,5,0,0,0,0,2,0,0,2,0
+Cold desert,0,0,0,0,3,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,3,0,0,0,0,0,3,0,0,0,0,0,0,3,0,0
+Cfa,0,0,10,0,10,0,0,0,0,0,10,0,0,0,0,0,10,0,0,0,0,0,0,0,0,0,0,10,0,0,0,0,0,0,0,0,0
+Humid Subtropical,0,0,0,0,0,0,0,0,0,0,10,0,0,0,0,0,10,0,0,10,0,0,0,0,0,0,0,10,0,0,0,0,0,0,0,10,0
